@@ -72,7 +72,7 @@ You need [Node.js](https://nodejs.org/) (version 18 or higher recommended) and n
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-username/livemd.git
+   git clone https://github.com/murtzwork5253/livemd.git
    cd livemd
    ```
 
